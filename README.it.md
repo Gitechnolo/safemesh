@@ -10,7 +10,7 @@ Challenge: *Cure più veloci e sicure*
 Comunicazione sanitaria riservata tra dispositivi vicini, senza server centrali:
 - Connessione diretta device-to-device (WebRTC DataChannel)
 - Crittografia end-to-end
-- Messaggistica di gruppo cifrata
+- Messaggistica di gruppo cifrata.
 
 ## Status
 
