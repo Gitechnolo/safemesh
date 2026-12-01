@@ -16,6 +16,18 @@ The prototype already demonstrates a solid, working architecture in the main flo
 - **Use cases and potential:** designed to support initial orientation in emergency or near-emergency/triage scenarios and preliminary medication data checks (as a step toward counterfeit prevention), while official verification still requires certified institutional sources.
 
 ```mermaid
+%%{init: {
+  'theme': 'base',
+  'themeVariables': {
+    'background': 'transparent',
+    'primaryColor': 'transparent',
+    'primaryBorderColor': '#888888',
+    'lineColor': '#888888',
+    'edgeLabelBackground': 'transparent',
+    'clusterBkg': 'transparent',
+    'clusterBorder': '#888888'
+  }
+}}%%
 flowchart TB
     subgraph Browser["Browser / Client PWA (SafeMesh / ReteSicura)"]
         UI["UI (index.html + style.css + i18n.js)\nTriage · Medication Check · Mesh · Settings"]
@@ -34,6 +46,8 @@ flowchart TB
     APP <-->|"readwrite / readonly"| IDB
     APP <--> MESH
     MESH <-->|"DataChannel netsicura\n(Manual SDP / loopback during init)"| Peer
+
+    style Browser fill:transparent,stroke:#888888,stroke-width:1.5px
 ```
 
 ### How the Infrastructure Works 
