@@ -18,18 +18,6 @@ Il prototipo dimostra già un'architettura solida e funzionante nei flussi princ
 ## Architettura
 
 ```mermaid
-%%{init: {
-  'theme': 'base',
-  'themeVariables': {
-    'background': 'transparent',
-    'primaryColor': 'transparent',
-    'primaryBorderColor': '#888888',
-    'lineColor': '#888888',
-    'edgeLabelBackground': 'transparent',
-    'clusterBkg': 'transparent',
-    'clusterBorder': '#888888'
-  }
-}}%%
 flowchart TB
     subgraph Browser["Browser / Client PWA (SafeMesh / ReteSicura)"]
         UI["UI (index.html + style.css + i18n.js)\nTriage · Medication Check · Mesh · Settings"]
@@ -48,8 +36,6 @@ flowchart TB
     APP <-->|"readwrite / readonly"| IDB
     APP <--> MESH
     MESH <-->|"DataChannel netsicura\n(Manual SDP / loopback during init)"| Peer
-
-    style Browser fill:transparent,stroke:#888888,stroke-width:1.5px
 ```
 ### Come funziona l'infrastruttura
 
