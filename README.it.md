@@ -18,24 +18,38 @@ Il prototipo dimostra già un'architettura solida e funzionante nei flussi princ
 ## Architettura
 
 ```mermaid
+%%{init: {
+  'theme': 'base',
+  'themeVariables': {
+    'background': 'transparent',
+    'primaryColor': 'transparent',
+    'primaryBorderColor': '#888888',
+    'lineColor': '#888888',
+    'edgeLabelBackground': 'transparent',
+    'clusterBkg': 'transparent',
+    'clusterBorder': '#888888'
+  }
+}}%%
 flowchart TB
     subgraph Browser["Browser / Client PWA (SafeMesh / ReteSicura)"]
-        UI["UI (index.html + style.css + i18n.js)\nTriage · Verifica Farmaco · Mesh · Impostazioni"]
+        UI["UI (index.html + style.css + i18n.js)\nTriage · Medication Check · Mesh · Settings"]
         APP["js/app.js + js/ai.js\nTriageEngine · CRDTNode · CryptoEngine · JSON I/O"]
         SW["Service Worker (sw.js)\nCache: netsicura-v3 (cache-first)"]
         IDB["IndexedDB (netsicura_db)\nStores: medications, messages, peers"]
         MESH["MeshNode (js/mesh.js)\nWeb Bluetooth + WebRTC (iceServers: [])"]
     end
 
-    Assets["Risorse statiche\ndocs/assets/icon-*.png · data/medications.json · i18n/*.json"]
-    Peer["Nodo Peer Remoto\nRTCPeerConnection / RTCDataChannel"]
+    Assets["Static resources\ndocs/assets/icon-*.png · data/medications.json · i18n/*.json"]
+    Peer["Remote Peer Node\nRTCPeerConnection / RTCDataChannel"]
 
     UI <--> APP
     APP <-->|"Fetch / Cache-first"| SW
     SW <-->|"Pre-cache / Fetch"| Assets
     APP <-->|"readwrite / readonly"| IDB
     APP <--> MESH
-    MESH <-->|"DataChannel netsicura\n(SDP manuale / loopback in init)"| Peer
+    MESH <-->|"DataChannel netsicura\n(Manual SDP / loopback during init)"| Peer
+
+    style Browser fill:transparent,stroke:#888888,stroke-width:1.5px
 ```
 ### Come funziona l'infrastruttura
 
