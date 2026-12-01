@@ -44,6 +44,6 @@ Reports can be made by:
 - Opening a private issue (tagged `@moderator`) or using a private reporting channel if available
 - Contacting the maintainers directly (if public)
 
-We take all reports seriously and will act promptly and fairly.
+We take all reports seriously and will act promptly and fairly
 
   
