@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "SafeMesh / ReteSicura — Cure Offline",
+  "short_name": "SafeMesh",
+  "description": "Ponte offline per cure accessibili in zone a bassa connettività",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./docs/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./docs/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
