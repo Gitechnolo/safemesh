@@ -1,0 +1,50 @@
+[
+  {
+    "id": "med_001",
+    "name": "Paracetamolo",
+    "batch": "PC2024-0001",
+    "authorized_channels": ["ch_01", "ch_03", "ch_05"],
+    "category": "antifebbrile",
+    "updated": "2026-11-01T00:00:00Z"
+  },
+  {
+    "id": "med_002",
+    "name": "Ibruprofene",
+    "batch": "IB2024-0002",
+    "authorized_channels": ["ch_01", "ch_02"],
+    "category": "antinfiammatorio",
+    "updated": "2026-11-01T00:00:00Z"
+  },
+  {
+    "id": "med_003",
+    "name": "Insulina Glargine",
+    "batch": "BG2024-8871",
+    "authorized_channels": ["ch_01", "ch_05", "ch_09"],
+    "category": "insulina",
+    "updated": "2026-11-15T00:00:00Z"
+  },
+  {
+    "id": "med_004",
+    "name": "Amoxicillina",
+    "batch": "AX2024-5543",
+    "authorized_channels": ["ch_01", "ch_02", "ch_03"],
+    "category": "antibiotico",
+    "updated": "2026-10-20T00:00:00Z"
+  },
+  {
+    "id": "med_005",
+    "name": "Soluzione reidratante orale",
+    "batch": "SR2024-1001",
+    "authorized_channels": ["ch_01", "ch_02", "ch_03", "ch_04", "ch_05"],
+    "category": "reidratante",
+    "updated": "2026-11-10T00:00:00Z"
+  },
+  {
+    "id": "med_006",
+    "name": "Clopidogrel",
+    "batch": "CP2024-2200",
+    "authorized_channels": ["ch_01", "ch_05"],
+    "category": "antiaggregante",
+    "updated": "2026-09-15T00:00:00Z"
+  }
+]
