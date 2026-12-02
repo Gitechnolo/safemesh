@@ -30,6 +30,6 @@ The full legal text is available at:
 Offline-first resilient web tools for peer-to-peer connection and accessible health/triage support.
 
 Author: **Fabrizio** ([@Gitechnolo](https://github.com/Gitechnolo))  
-Project: [https://github.com/Gitechnolo/biotechproject](https://github.com/safemesh/biotechproject)
+Project: [https://github.com/Gitechnolo/safemesh](https://github.com/safemesh)
 
 > “Anyone can contribute. Just respect the origin, and keep building with care.”
