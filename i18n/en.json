@@ -1,0 +1,75 @@
+{
+  "app": {
+    "title": "SafeMesh",
+    "subtitle": "Offline-first bridge for accessible healthcare"
+  },
+  "nav": {
+    "triover": "Triage",
+    "medcheck": "Med Check",
+    "mesh": "Mesh Network",
+    "settings": "Settings"
+  },
+  "triover": {
+    "title": "Symptom Triage",
+    "age": "Age",
+    "fever": "High fever (>38.5°C)",
+    "breathing": "Breathing difficulties",
+    "pain": "Severe abdominal pain",
+    "dehydration": "Dehydration signs",
+    "bleeding": "Active bleeding",
+    "neuro": "Confusion / loss of consciousness",
+    "analyze": "Analyze",
+    "no_symptoms": "No critical symptoms detected",
+    "emergency": "EMERGENCY — Seek immediate assistance",
+    "urgent": "URGENT — Rehydration needed",
+    "attention": "ATTENTION — Monitoring advised",
+    "low_risk": "Low risk — Continue monitoring",
+    "action": "ACTION:"
+  },
+  "medcheck": {
+    "title": "Medication Verification",
+    "name": "Medication name",
+    "batch": "Batch number",
+    "verify": "Verify",
+    "safe": "✓ Authorized channel",
+    "suspicious": "✗ Counterfeit suspected",
+    "not_found": "⚠ Not found in local database",
+    "not_found_hint": "Database may not be updated. Verify when connectivity is available.",
+    "batch_label": "Batch",
+    "name_label": "Name",
+    "channels_label": "Authorized channels",
+    "no_channels": "None listed"
+  },
+  "mesh": {
+    "title": "Local Mesh Network",
+    "waiting": "⏳ Waiting...",
+    "scanning_active": "⏹ Stop",
+    "scan": "📡 Scan",
+    "broadcast": "📢 Broadcast Message",
+    "msg_placeholder": "Encrypted message...",
+    "send": "Send",
+    "connected": "Connected",
+    "detected": "Detected",
+    "no_ble": "⚠️ Web Bluetooth not available — use WebRTC with WiFi hotspot",
+    "peers": "node(s) detected"
+  },
+  "settings": {
+    "title": "Settings",
+    "node_name": "Node name",
+    "language": "Language",
+    "export_db": "📤 Export Database",
+    "import_db": "📥 Import Database",
+    "db_exported": "✅ Database exported",
+    "db_imported": "✅ Database imported",
+    "ai_status": "AI on-device: not loaded (requires WebLLM)",
+    "ble_status": "Web Bluetooth: ",
+    "webrtc_status": "WebRTC: "
+  },
+  "common": {
+    "verified": "Verified offline",
+    "id": "ID",
+    "timestamp": "at",
+    "error": "Error",
+    "ok": "OK"
+  }
+}
