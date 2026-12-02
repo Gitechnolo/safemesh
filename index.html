@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="ReteSicura — ponte offline per cure accessibili">
+  <title data-i18n="app.title">ReteSicura</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./docs/assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./docs/assets/icon-192.png">
+</head>
+<body>
+  <header id="app-header">
+    <h1 data-i18n="app.title">ReteSicura</h1>
+    <nav id="main-nav">
+      <button data-view="triover" data-i18n="nav.triover" class="active">Triage</button>
+      <button data-view="medcheck" data-i18n="nav.medcheck">Verifica Farmaco</button>
+      <button data-view="mesh" data-i18n="nav.mesh">Rete Mesh</button>
+      <button data-view="settings" data-i18n="nav.settings">Impostazioni</button>
+    </nav>
+  </header>
+
+  <main id="app-main">
+    <!-- Triage View -->
+    <section id="view-triover" class="view active">
+      <h2 data-i18n="triover.title">Triage Sintomatologico</h2>
+      <form id="triage-form">
+        <label>
+          <span data-i18n="triover.age">Età</span>
+          <input type="number" id="tri-age" min="0" max="120">
+        </label>
+        <label>
+          <input type="checkbox" id="tri-fever">
+          <span data-i18n="triover.fever">Febbre alta (&gt;38.5°C)</span>
+        </label>
+        <label>
+          <input type="checkbox" id="tri-breathing">
+          <span data-i18n="triover.breathing">Difficoltà respiratorie</span>
+        </label>
+        <label>
+          <input type="checkbox" id="tri-pain">
+          <span data-i18n="triover.pain">Dolore addominale severo</span>
+        </label>
+        <label>
+          <input type="checkbox" id="tri-dehydration">
+          <span data-i18n="triover.dehydration">Segni disidratazione</span>
+        </label>
+        <label>
+          <input type="checkbox" id="tri-bleeding">
+          <span data-i18n="triover.bleeding">Sanguinamento attivo</span>
+        </label>
+        <label>
+          <input type="checkbox" id="tri-neuro">
+          <span data-i18n="triover.neuro">Confusione / perdita coscienza</span>
+        </label>
+        <button type="submit" id="triage-btn" data-i18n="triover.analyze">Analizza</button>
+      </form>
+      <div id="triage-result" class="result-box" hidden></div>
+    </section>
+
+    <!-- Medication Check View -->
+    <section id="view-medcheck" class="view">
+      <h2 data-i18n="medcheck.title">Verifica Farmaco</h2>
+      <form id="med-form">
+        <label>
+          <span data-i18n="medcheck.name">Nome farmaco</span>
+          <input type="text" id="med-name" list="med-suggestions" data-i18n-placeholder="medcheck.name" placeholder="Es. Insulina Glargine">
+          <datalist id="med-suggestions"></datalist>
+        </label>
+        <label>
+          <span data-i18n="medcheck.batch">Lotto</span>
+          <input type="text" id="med-batch" data-i18n-placeholder="medcheck.batch" placeholder="BG2024-8871">
+        </label>
+        <button type="submit" data-i18n="medcheck.verify">Verifica</button>
+      </form>
+      <div id="med-result" class="result-box" hidden></div>
+    </section>
+
+    <!-- Mesh View -->
+    <section id="view-mesh" class="view">
+      <h2 data-i18n="mesh.title">Rete Mesh Locale</h2>
+      <div id="mesh-status" class="status-box" data-i18n="mesh.waiting">⏳ In attesa...</div>
+      <div id="mesh-peers"></div>
+      <button id="mesh-scan" data-i18n="mesh.scan">📡 Scansiona</button>
+      <button id="mesh-broadcast" hidden data-i18n="mesh.broadcast">📢 Invia Messaggio di Gruppo</button>
+      <form id="mesh-msg-form" class="hidden">
+        <input type="text" id="mesh-msg-input" data-i18n-placeholder="mesh.msg_placeholder" placeholder="Messaggio crittografato...">
+        <button type="submit" data-i18n="mesh.send">Invia</button>
+      </form>
+      <div id="mesh-log"></div>
+    </section>
+
+    <!-- Settings View -->
+    <section id="view-settings" class="view">
+      <h2 data-i18n="settings.title">Impostazioni</h2>
+      <label>
+        <span data-i18n="settings.node_name">Nome nodo</span>
+        <input type="text" id="setting-name" data-i18n-placeholder="settings.node_name" placeholder="Il mio nome">
+      </label>
+      <label>
+        <span data-i18n="settings.language">Lingua</span>
+        <select id="setting-lang">
+          <option value="it">Italiano</option>
+          <option value="en">English</option>
+          <option value="ar">العربية</option>
+          <option value="uk">Українська</option>
+        </select>
+      </label>
+      <button id="db-export" data-i18n="settings.export_db">📤 Esporta Database</button>
+      <button id="db-import" data-i18n="settings.import_db">📥 Importa Database</button>
+      <div id="db-status"></div>
+      <div id="ai-status"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
