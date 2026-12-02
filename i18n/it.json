@@ -1,0 +1,75 @@
+{
+  "app": {
+    "title": "ReteSicura",
+    "subtitle": "Ponte offline per cure accessibili"
+  },
+  "nav": {
+    "triover": "Triage",
+    "medcheck": "Verifica Farmaco",
+    "mesh": "Rete Mesh",
+    "settings": "Impostazioni"
+  },
+  "triover": {
+    "title": "Triage Sintomatologico",
+    "age": "Età",
+    "fever": "Febbre alta (>38.5°C)",
+    "breathing": "Difficoltà respiratorie",
+    "pain": "Dolore addominale severo",
+    "dehydration": "Segni disidratazione",
+    "bleeding": "Sanguinamento attivo",
+    "neuro": "Confusione / perdita coscienza",
+    "analyze": "Analizza",
+    "no_symptoms": "Nessun sintomo critico rilevato",
+    "emergency": "🚨 EMERGENZA — Cerca assistenza immediata",
+    "urgent": "⚠️ URGENTE — Reidratazione necessaria",
+    "attention": "⚠️ ATTENZIONE — Monitoraggio consigliato",
+    "low_risk": "✅ Nessun sintomo grave",
+    "action": "AZIONE:"
+  },
+  "medcheck": {
+    "title": "Verifica Farmaco",
+    "name": "Nome farmaco",
+    "batch": "Numero lotto",
+    "verify": "Verifica",
+    "safe": "✓ Canale autorizzato",
+    "suspicious": "✗ Sospetto contraffazione",
+    "not_found": "⚠ Non trovato nel database locale",
+    "not_found_hint": "Il database potrebbe non essere aggiornato. Verifica quando disponibile la rete.",
+    "batch_label": "Lotto",
+    "name_label": "Nome",
+    "channels_label": "Canali autorizzati",
+    "no_channels": "Nessuno in lista"
+  },
+  "mesh": {
+    "title": "Rete Mesh Locale",
+    "waiting": "⏳ In attesa...",
+    "scanning_active": "⏹ Stop",
+    "scan": "📡 Scansiona",
+    "broadcast": "📢 Invia Messaggio di Gruppo",
+    "msg_placeholder": "Messaggio crittografato...",
+    "send": "Invia",
+    "connected": "● Connesso",
+    "detected": "○ Rilevato",
+    "no_ble": "⚠️ Web Bluetooth non disponibile — usa WebRTC con hotspot WiFi",
+    "peers": "nodo/i rilevato/i"
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "node_name": "Nome nodo",
+    "language": "Lingua",
+    "export_db": "📤 Esporta Database",
+    "import_db": "📥 Importa Database",
+    "db_exported": "✅ Database esportato",
+    "db_imported": "✅ Database importato",
+    "ai_status": "AI on-device: non caricata (richiede WebLLM)",
+    "ble_status": "Web Bluetooth: ",
+    "webrtc_status": "WebRTC: "
+  },
+  "common": {
+    "verified": "Verificato offline",
+    "id": "ID",
+    "timestamp": "alle",
+    "error": "Errore",
+    "ok": "OK"
+  }
+}
