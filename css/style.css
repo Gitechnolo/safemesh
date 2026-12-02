@@ -1,0 +1,276 @@
+/* ============================================================
+   ReteSicura — Zero-framework CSS
+   Total: ~10KB. Mobile-first, no reset library.
+   ============================================================ */
+
+:root {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+  --primary: #3b82f6;
+  --primary-dark: #2563eb;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --radius: 8px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Reset minimale */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+/* Header */
+#app-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border-bottom: 1px solid #334155;
+}
+
+#app-header h1 {
+  font-size: 18px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+#main-nav {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+#main-nav button {
+  flex: 1;
+  min-width: 70px;
+  padding: 8px 10px;
+  background: transparent;
+  border: 1px solid #334155;
+  border-radius: var(--radius);
+  color: var(--text-muted);
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+#main-nav button.active,
+#main-nav button:hover {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+/* Main views */
+#app-main {
+  padding: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.view {
+  display: none;
+}
+
+.view.active {
+  display: block;
+}
+
+.view h2 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: var(--primary);
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+form input[type="text"],
+form input[type="number"],
+form select {
+  padding: 10px 12px;
+  background: var(--surface);
+  border: 1px solid #334155;
+  border-radius: var(--radius);
+  color: var(--text);
+  font-size: 14px;
+  font-family: var(--font);
+}
+
+form input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: var(--primary);
+}
+
+form button[type="submit"] {
+  padding: 12px 16px;
+  background: var(--primary);
+  border: none;
+  border-radius: var(--radius);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+form button[type="submit"]:hover {
+  background: var(--primary-dark);
+}
+
+/* Buttons */
+button:not([type="submit"]) {
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid #334155;
+  border-radius: var(--radius);
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.15s;
+}
+
+button:hover {
+  background: #334155;
+}
+
+/* Result boxes */
+.result-box {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  border-left: 4px solid var(--primary);
+  background: var(--surface);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.result-box.success {
+  border-left-color: var(--success);
+}
+
+.result-box.danger {
+  border-left-color: var(--danger);
+}
+
+.result-box.warning {
+  border-left-color: var(--warning);
+}
+
+/* Status boxes */
+.status-box {
+  padding: 12px 14px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+/* Mesh peers */
+#mesh-peers {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.peer-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  font-size: 13px;
+}
+
+.peer-card .peer-name {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.peer-card .peer-signal {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.peer-card .peer-connected {
+  color: var(--success);
+  font-weight: 600;
+}
+
+/* Mesh log */
+#mesh-log {
+  margin-top: 12px;
+  max-height: 200px;
+  overflow-y: auto;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-family: monospace;
+}
+
+#mesh-log p {
+  padding: 4px 0;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* Settings */
+#db-status, #ai-status {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Utility */
+.hidden { display: none !important; }
+
+/* Small screens */
+@media (max-width: 360px) {
+  #main-nav button {
+    font-size: 12px;
+    padding: 6px 8px;
+    min-width: 60px;
+  }
+}
+
+/* Print */
+@media print {
+  #app-header, button, form { display: none; }
+  .view { display: block !important; }
+}
